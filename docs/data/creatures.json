@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-23T12:21:00.108565+00:00",
-  "count": 718,
+  "updated_at": "2026-11-30T13:30:34.781875+00:00",
+  "count": 730,
   "failed_races": [],
   "creatures": [
     {
@@ -5757,6 +5757,29 @@
       "is_lootable": true
     },
     {
+      "name": "Giant Rats",
+      "race": "giantrat",
+      "image_url": "https://static.tibia.com/images/library/giantrat.gif",
+      "hitpoints": 3000,
+      "experience_points": 2700,
+      "strong": [
+        "death",
+        "holy",
+        "ice"
+      ],
+      "weakness": [
+        "earth",
+        "physical"
+      ],
+      "immune": [],
+      "healed": [],
+      "be_paralysed": false,
+      "be_convinced": false,
+      "be_summoned": false,
+      "see_invisible": true,
+      "is_lootable": true
+    },
+    {
       "name": "Giant Spiders",
       "race": "giantspider",
       "image_url": "https://static.tibia.com/images/library/giantspider.gif",
@@ -6302,6 +6325,103 @@
       "is_lootable": true
     },
     {
+      "name": "Greater Greeds",
+      "race": "greatergreed",
+      "image_url": "https://static.tibia.com/images/library/greatergreed.gif",
+      "hitpoints": 5500,
+      "experience_points": 6250,
+      "strong": [
+        "earth",
+        "fire",
+        "holy"
+      ],
+      "weakness": [
+        "death",
+        "energy",
+        "ice",
+        "physical"
+      ],
+      "immune": [],
+      "healed": [],
+      "be_paralysed": false,
+      "be_convinced": false,
+      "be_summoned": false,
+      "see_invisible": true,
+      "is_lootable": true
+    },
+    {
+      "name": "Greed Elementals",
+      "race": "greedelemental",
+      "image_url": "https://static.tibia.com/images/library/greedelemental.gif",
+      "hitpoints": 4250,
+      "experience_points": 3750,
+      "strong": [
+        "earth",
+        "fire",
+        "holy",
+        "physical"
+      ],
+      "weakness": [
+        "death",
+        "energy",
+        "ice"
+      ],
+      "immune": [],
+      "healed": [],
+      "be_paralysed": false,
+      "be_convinced": false,
+      "be_summoned": false,
+      "see_invisible": true,
+      "is_lootable": true
+    },
+    {
+      "name": "Greedcarrier Rats",
+      "race": "greedcarrierrat",
+      "image_url": "https://static.tibia.com/images/library/greedcarrierrat.gif",
+      "hitpoints": 3300,
+      "experience_points": 3300,
+      "strong": [
+        "death",
+        "holy",
+        "ice"
+      ],
+      "weakness": [
+        "earth",
+        "physical"
+      ],
+      "immune": [],
+      "healed": [],
+      "be_paralysed": false,
+      "be_convinced": false,
+      "be_summoned": false,
+      "see_invisible": true,
+      "is_lootable": true
+    },
+    {
+      "name": "Greedweavers",
+      "race": "greedweaver",
+      "image_url": "https://static.tibia.com/images/library/greedweaver.gif",
+      "hitpoints": 4500,
+      "experience_points": 4500,
+      "strong": [
+        "earth",
+        "fire",
+        "holy"
+      ],
+      "weakness": [
+        "death",
+        "energy",
+        "ice"
+      ],
+      "immune": [],
+      "healed": [],
+      "be_paralysed": false,
+      "be_convinced": false,
+      "be_summoned": false,
+      "see_invisible": true,
+      "is_lootable": true
+    },
+    {
       "name": "Green Djinns",
       "race": "greendjinn",
       "image_url": "https://static.tibia.com/images/library/greendjinn.gif",
@@ -6794,6 +6914,29 @@
         "energy",
         "ice"
       ],
+      "healed": [],
+      "be_paralysed": false,
+      "be_convinced": false,
+      "be_summoned": false,
+      "see_invisible": true,
+      "is_lootable": true
+    },
+    {
+      "name": "Hoarder Rats",
+      "race": "hoarderrat",
+      "image_url": "https://static.tibia.com/images/library/hoarderrat.gif",
+      "hitpoints": 4000,
+      "experience_points": 4400,
+      "strong": [
+        "death",
+        "holy",
+        "ice"
+      ],
+      "weakness": [
+        "earth",
+        "physical"
+      ],
+      "immune": [],
       "healed": [],
       "be_paralysed": false,
       "be_convinced": false,
@@ -10364,6 +10507,156 @@
         "death",
         "earth"
       ],
+      "healed": [],
+      "be_paralysed": false,
+      "be_convinced": false,
+      "be_summoned": false,
+      "see_invisible": true,
+      "is_lootable": true
+    },
+    {
+      "name": "Omega Bastions",
+      "race": "omegabastion",
+      "image_url": "https://static.tibia.com/images/library/omegabastion.gif",
+      "hitpoints": 10600,
+      "experience_points": 8400,
+      "strong": [
+        "earth",
+        "fire",
+        "physical"
+      ],
+      "weakness": [
+        "death",
+        "energy",
+        "holy",
+        "ice"
+      ],
+      "immune": [],
+      "healed": [],
+      "be_paralysed": false,
+      "be_convinced": false,
+      "be_summoned": false,
+      "see_invisible": true,
+      "is_lootable": true
+    },
+    {
+      "name": "Omega Battlers",
+      "race": "omegabattler",
+      "image_url": "https://static.tibia.com/images/library/omegabattler.gif",
+      "hitpoints": 11200,
+      "experience_points": 9000,
+      "strong": [
+        "earth",
+        "fire",
+        "physical"
+      ],
+      "weakness": [
+        "death",
+        "energy",
+        "holy",
+        "ice"
+      ],
+      "immune": [],
+      "healed": [],
+      "be_paralysed": false,
+      "be_convinced": false,
+      "be_summoned": false,
+      "see_invisible": true,
+      "is_lootable": true
+    },
+    {
+      "name": "Omega Bulwarks",
+      "race": "omegabulwark",
+      "image_url": "https://static.tibia.com/images/library/omegabulwark.gif",
+      "hitpoints": 11400,
+      "experience_points": 8600,
+      "strong": [
+        "earth",
+        "fire",
+        "physical"
+      ],
+      "weakness": [
+        "death",
+        "energy",
+        "holy",
+        "ice"
+      ],
+      "immune": [],
+      "healed": [],
+      "be_paralysed": false,
+      "be_convinced": false,
+      "be_summoned": false,
+      "see_invisible": true,
+      "is_lootable": true
+    },
+    {
+      "name": "Omega Cinderflayers",
+      "race": "omegacinderflayer",
+      "image_url": "https://static.tibia.com/images/library/omegacinderflayer.gif",
+      "hitpoints": 31400,
+      "experience_points": 45500,
+      "strong": [
+        "earth",
+        "fire",
+        "physical"
+      ],
+      "weakness": [
+        "death",
+        "energy",
+        "holy",
+        "ice"
+      ],
+      "immune": [],
+      "healed": [],
+      "be_paralysed": false,
+      "be_convinced": false,
+      "be_summoned": false,
+      "see_invisible": true,
+      "is_lootable": true
+    },
+    {
+      "name": "Omega Moonbreakers",
+      "race": "omegamoonbreaker",
+      "image_url": "https://static.tibia.com/images/library/omegamoonbreaker.gif",
+      "hitpoints": 33800,
+      "experience_points": 48500,
+      "strong": [
+        "earth",
+        "fire",
+        "physical"
+      ],
+      "weakness": [
+        "death",
+        "energy",
+        "holy",
+        "ice"
+      ],
+      "immune": [],
+      "healed": [],
+      "be_paralysed": false,
+      "be_convinced": false,
+      "be_summoned": false,
+      "see_invisible": true,
+      "is_lootable": true
+    },
+    {
+      "name": "Omega Ramparts",
+      "race": "omegarampart",
+      "image_url": "https://static.tibia.com/images/library/omegarampart.gif",
+      "hitpoints": 34500,
+      "experience_points": 50500,
+      "strong": [
+        "earth",
+        "fire",
+        "physical"
+      ],
+      "weakness": [
+        "death",
+        "energy",
+        "holy",
+        "ice"
+      ],
+      "immune": [],
       "healed": [],
       "be_paralysed": false,
       "be_convinced": false,
